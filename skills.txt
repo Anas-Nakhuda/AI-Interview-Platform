@@ -1,0 +1,76 @@
+# ================= PROGRAMMING =================
+python
+java
+c++
+c
+javascript
+typescript
+oops
+data structures
+algorithms
+problem solving
+recursion
+
+# ================= WEB DEVELOPMENT =================
+html
+css
+react
+angular
+node
+express
+flask
+django
+rest api
+graphql
+authentication
+jwt
+
+# ================= DATABASES =================
+sql
+mysql
+postgresql
+mongodb
+firebase
+database design
+normalization
+indexing
+
+# ================= DATA SCIENCE / ML =================
+machine learning
+deep learning
+nlp
+data science
+pandas
+numpy
+scikit-learn
+tensorflow
+pytorch
+statistics
+data visualization
+power bi
+tableau
+
+# ================= DEVOPS / CLOUD =================
+git
+github
+linux
+docker
+kubernetes
+aws
+azure
+gcp
+ci/cd
+jenkins
+terraform
+
+# ================= SOFT SKILLS =================
+communication
+teamwork
+leadership
+critical thinking
+time management
+adaptability
+presentation
+project management
+agile
+scrum
