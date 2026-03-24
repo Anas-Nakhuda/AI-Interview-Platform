@@ -1,4 +1,4 @@
-# 🧠 AI Interview Platform!
+# 🧠 AI Interview Platform
 
 A professional adaptive interview system built using Python and Streamlit.
 
